@@ -1,14 +1,15 @@
 # Welcome to the QmapShack.AppImage wiki!
 
 ## Downloads
-Build from 2021-04-05 based on **Ubuntu 18.04 Dockerfile** | 244 MB | [Download](https://cloud.karl-karsten.de/index.php/s/BmbGWFd8jR5GrN9)
 
-Checksum with sha256sum:
+Based on commit:
+[\[QMS-360\]](https://github.com/Maproom/qmapshack/commit/d1d98ffe365530f5a16bb86b114f8731dbed13d7 "[QMS-360] Fix compile flags for Windows 64bit") |  Fix compile flags for Windows 64bit | d1d98ff | 2021-04-09
 
-	dda905a37eafb1cc9084d507e0c314971eda975de12c1e0df83f63f075e195ca  QMapShack-x86_64.AppImage
+|Dockerfile_|Size|Download|Checksum by sha256sum|
+|:-:|-:|:-:|:-:|
+|Ubuntu-18.04|243MB|[Download](https://cloud.karl-karsten.de/index.php/s/rT4mXM6mf2kKzxw)|a86f264f1d9ae9b1714e76babe764ad179175a2e5b4411dffe98f20b65fa827a|
+|Fedora-33|230MB|[Download](https://cloud.karl-karsten.de/index.php/s/MjCwoASGk9gWF8L)|bf5928db3a9fa1116fc68a5a03869308b8c5220941ecd1c93c0c351907686913|
+|openSUSE-15.2|195MB|[Download](https://cloud.karl-karsten.de/index.php/s/xBcTg8HfZEGWPpm)|5a4e5e3bc99811fb54f96c81a42917a5a7d1aaed878ad0523f84e47b07a42259|
 
-## Making executable after Download
-
+## Making executable after download
 	chmod +x QMapShack-x86_64.AppImage
----
-
