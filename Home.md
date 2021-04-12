@@ -1,7 +1,7 @@
 # Welcome to the QmapShack.AppImage wiki!
 
 ## Downloads
-Build from 2021-04-05 based on Ubuntu 18.04 Dockerfile | 244 MB | [Download](https://cloud.karl-karsten.de/index.php/s/BmbGWFd8jR5GrN9)
+Build from 2021-04-05 based on ***Ubuntu 18.04 Dockerfile*** | 244 MB | [Download](https://cloud.karl-karsten.de/index.php/s/BmbGWFd8jR5GrN9)
 
 Checksum with sha256sum:
 
