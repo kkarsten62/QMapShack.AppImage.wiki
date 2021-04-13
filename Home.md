@@ -8,7 +8,7 @@ Based on commit:
 |Dockerfile_|Size|Download|Checksum by sha256sum|
 |:-:|-:|:-:|:-:|
 |Ubuntu-18.04|243MB|[Download](https://cloud.karl-karsten.de/index.php/s/rT4mXM6mf2kKzxw)|a86f264f1d9ae9b1714e76babe764ad179175a2e5b4411dffe98f20b65fa827a|
-|Fedora-33|230MB|[Download](https://cloud.karl-karsten.de/index.php/s/MjCwoASGk9gWF8L)|bf5928db3a9fa1116fc68a5a03869308b8c5220941ecd1c93c0c351907686913|
+|Fedora-33|230MB|[Download](https://cloud.karl-karsten.de/index.php/s/JpRg2BNn2DyfiLW)|52809d8a96075bbb9c5614beeb26c9c8b45261f1879068d672e1587f4115b4ad|
 |openSUSE-15.2|195MB|[Download](https://cloud.karl-karsten.de/index.php/s/xBcTg8HfZEGWPpm)|5a4e5e3bc99811fb54f96c81a42917a5a7d1aaed878ad0523f84e47b07a42259|
 
 ## Making executable after download
