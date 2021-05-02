@@ -3,7 +3,7 @@
 ## Downloads
 
 Based on commit:
-[\[QMS-xxx\]](https://github.com/Maproom/qmapshack/commit/ce0a7e5a557ac1ff474684892fec740c9ffa794f "[QMS-xxx]  Refine templates to hide comments") | Refine templates to hide comments | d1d98ff | 2021-04-28
+[\[QMS-xxx\]](https://github.com/Maproom/qmapshack/commit/ce0a7e5a557ac1ff474684892fec740c9ffa794f "[QMS-xxx]  Refine templates to hide comments") | Refine templates to hide comments | ce0a7e5 | 2021-04-28
 
 |Dockerfile_|Size|Download|Checksum by sha256sum|
 |:-:|-:|:-:|:-:|
