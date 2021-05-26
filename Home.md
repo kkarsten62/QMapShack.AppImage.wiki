@@ -2,7 +2,10 @@
 
 ## Downloads
 
-Based on commit:
+Official latest **QMS version 1.16.0** can be downloaded from [here](https://github.com/Maproom/qmapshack/releases).
+
+---
+Based on one of latest development commit:
 [\[QMS-373\]](https://github.com/Maproom/qmapshack/commit/ce0a7e5a557ac1ff474684892fec740c9ffa794f "[QMS-373]  Refine templates to hide comments") | Refine templates to hide comments | ce0a7e5 | 2021-04-28
 
 |Dockerfile_|Size|Download|Checksum by sha256sum|
