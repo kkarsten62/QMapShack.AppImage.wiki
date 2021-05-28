@@ -2,7 +2,7 @@
 
 ## Downloads
 
-Official latest **QMS version 1.16.0** can be downloaded from [here](https://github.com/Maproom/qmapshack/releases).
+Official latest AppImages for **QMS version 1.16.0** can be downloaded from [here](https://github.com/Maproom/qmapshack/releases).
 
 ---
 Based on one of latest development commit:
