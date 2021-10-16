@@ -6,7 +6,7 @@ Official latest QmapShack.AppImages for **QMS version 1.16.0** can be downloaded
 
 ## Development version
 Based on **QMS 1.16.0-dev** development commit:
-[\[cc99bf1\]](https://github.com/Maproom/qmapshack/commit/ce0a7e5a557ac1ff474684892fec740c9ffa794f "[cc99bf1] Update qmapshack_ca.ts") | Update qmapshack_ca.ts | 2021-10-15
+[\[cc99bf1\]](https://github.com/Maproom/qmapshack/commit/cc99bf17fb5ccfbceaadb09b02076413c8373e9d "[cc99bf1] Update qmapshack_ca.ts") | Update qmapshack_ca.ts | 2021-10-15
 
 Based on **PROJ 8.1.1-dev** development commit (for Release 8.2.0, 2021-11-01):
 [\[0492847\]](https://github.com/OSGeo/PROJ/commit/04928472dbee772b6b31c78352dc486fb6543a91) | Add transformations for GGM10, Mexican geoid model | 2021-10-15
