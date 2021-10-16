@@ -1,8 +1,8 @@
-# Welcome to the QmapShack.AppImage wiki!
+# Welcome to the QMapShack.AppImage wiki!
 
 ## Official latest version
 
-Official latest QmapShack.AppImages for **QMS version 1.16.0** can be downloaded from [here](https://github.com/Maproom/qmapshack/releases).
+Official latest QMapShack.AppImages for **QMS version 1.16.0** can be downloaded from [here](https://github.com/Maproom/qmapshack/releases).
 
 ## Development version
 Based on **QMS 1.16.0-dev** development commit:
