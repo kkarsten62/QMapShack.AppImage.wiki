@@ -2,7 +2,7 @@
 
 ## Official latest version
 
-Official latest QmapShack.AppImages for **QMapShack version 1.16.0** can be downloaded from [here](https://github.com/Maproom/qmapshack/releases).
+Official latest QmapShack.AppImages for **QMapShack V_1.16.1** can be downloaded from [here](https://github.com/Maproom/qmapshack/releases).
 
 ## Development Version 1.16.0-development.1
 Based on **QMapShack 1.16.0-development** commit: [\[e350f61\]](https://github.com/Maproom/qmapshack/commit/e350f61bc979e07ac12f0906ca9d7b6833d382a3), 2021-10-18
