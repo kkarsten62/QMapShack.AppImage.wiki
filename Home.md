@@ -4,6 +4,8 @@
 Based on **QMapShack 1.16.1-development** commit: [\2bf08eb\]](https://github.com/Maproom/qmapshack/commit/2bf08eb5b6cbc367b3dd7fb3b7d2e9ab33e135eb)
 2022-01-26 \[QMS-342\] Read GPX files as POIs: \[QMS-505\] Rename Classes
 
+**Download links currently under maintenance!**
+
 |Dockerfile_|Size|Download|Checksum by sha256sum|
 |:-:|-:|:-:|:-:|
 |Ubuntu-18.04|255 MB|[Download](https://cloud.karl-karsten.de/index.php/s/aWjzTjCSeSbrHXe)|e69faf7e6762652c44a47f251c447cb7bb9fc6a57212c944bdfcbacba896ee7b|
