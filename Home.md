@@ -2,7 +2,7 @@
 
 ## Development version: 1.16.1-development.2
 Based on **QMapShack 1.16.1-development** commit: [\2bf08eb\]](https://github.com/Maproom/qmapshack/commit/2bf08eb5b6cbc367b3dd7fb3b7d2e9ab33e135eb)
-2022-01-26 \[QMS-342\] Read GPX files as POIs: \[QMS-505\] Rename Classes
+2022-04-19 \[QMS-342\] Read GPX files as POIs: \[QMS-505\] Rename Classes
 
 |Dockerfile_|Size|Download|Checksum by sha256sum|
 |:-:|-:|:-:|:-:|
