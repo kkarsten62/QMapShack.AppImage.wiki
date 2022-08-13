@@ -1,18 +1,23 @@
 # QMapShack.AppImage wiki
 
-## Development version: 1.16.1-development.2
-Based on **QMapShack 1.16.1-development** commit: [\2bf08eb\]](https://github.com/Maproom/qmapshack/commit/2bf08eb5b6cbc367b3dd7fb3b7d2e9ab33e135eb)
-2022-04-19 \[QMS-342\] Read GPX files as POIs: \[QMS-505\] Rename Classes
+## Development version: 1.16.1-development.3
+Based on **QMapShack 1.16.1-development** commit: [da8c041](https://github.com/Maproom/qmapshack/commit/da8c0414e495d1443ed58727e07073045323db71)
+2022-08-07 \[QMS-535\] Loading a map view does not reset the layer checkboxes
 
-|Dockerfile_|Size|Download|Checksum by sha256sum|
-|:-:|-:|:-:|:-:|
-|Ubuntu-18.04|255 MB|[Download](https://cloud.karl-karsten.de/s/8RdnFyJzg5woHBS)|e69faf7e6762652c44a47f251c447cb7bb9fc6a57212c944bdfcbacba896ee7b|
-|Ubuntu-22.04|300 MB|[Download](https://cloud.karl-karsten.de/s/W8AQ3bzQSEk2Zjs)|4105b293434be868f4c63203ab3d26d23b1933d764731726c4afcb75fc3e05b8|
-|Fedora-33|251 MB|[Download](https://cloud.karl-karsten.de/s/dNj2YMXJJoEX9sE)|81193253c1d0af1b6e5a0de951908ef173b2e5d4eeef5f490c3f5da21fd19ca6|
-|openSUSE-15.2|220 MB|[Download](https://cloud.karl-karsten.de/s/qMAs5HqRk5XAECw)|f5cc697419429516f9c08053dcc90087757d3d4552c39f15cdcc1884502cd543|
-|Manjaro-21.2|273 MB|[Download](https://cloud.karl-karsten.de/s/36Q9kFDNCd2dGpj)|ea72454a19dd20e2dcf33c3e7f1b32eba963c9fd2a7e0a6ffdd61291a1032c23|
+|Dockerfile_|Size|Checksum by sha256sum|
+|:-|-|:-|
+|[Ubuntu-22.04](https://cloud.karl-karsten.de/s/C5xFS7eqrb5oDSF)|301 MB|4cedb5b6f8f3df91e317ed971247d1d0d5fcc778e0f2c2ea8959343c8a9131cd|
+|[Fedora-35](https://cloud.karl-karsten.de/s/6Q3AyLt4GGSD9xs)|810 MB|ccf0c996033994172ba70924d192c35d97b6b6288998b7574c5ecbd4e54a5e94|
+|[openSUSE-15.4](https://cloud.karl-karsten.de/s/PSS9RT3s6WbwHTX)|234 MB|b3211d238c768a2c5bcf74064baa709cb9dbf5f437ce707787f444f16600c0e0|
 
 ## Official latest version: QMapShack V_1.16.1
 Official latest QMapShack.AppImages can be downloaded from [here](https://github.com/Maproom/qmapshack/releases).
-## Making executable after download
-	chmod +x QMapShack-x86_64.AppImage
+## QMapShack.AppImages out of service
+|Dockerfile_|Size|Checksum by sha256sum|Latest QMapShack commit|Can be used with|Comments|
+|:-|:-|:-|:-|:-|:-|
+|[Ubuntu-18.04](https://cloud.karl-karsten.de/s/4LTTxixKAmsHXrE)|257 MB|1264bae890805d7052df370601456bff5f0e0ba41b07ad18cca38ca53ecd0126|[269272f](https://github.com/Maproom/qmapshack/commit/269272f1ee6ab19b1a8cf72c6817d20c6e34d1f0)|Ubuntu 20.04|Qt version < 5.15.2|
+|[Fedora-33](https://cloud.karl-karsten.de/s/SRMrZFpFq4zoMd9)|253 MB|260beb33094e0a3c2b40e5d6a2f381bde8466a6de9c903dd448184a4c44c22ca|[da8c041](https://github.com/Maproom/qmapshack/commit/da8c0414e495d1443ed58727e07073045323db71)|Fedora 34|Distro end of live|
+|[openSUSE-15.2](https://cloud.karl-karsten.de/s/b8QQx8xfTRexmDm)|221 MB|e673d5cb812f33404aca4b9cc03a5f5b8b580cb0f389edebd9bc04d97fc830e8|[269272f](https://github.com/Maproom/qmapshack/commit/269272f1ee6ab19b1a8cf72c6817d20c6e34d1f0)|openSUSE 15.3|Distro end of live; Qt version < 5.15.2|
+## Making QMapShack.AppImage executable after download
+`chmod +x QMapShack-x86_64.AppImage`
+
