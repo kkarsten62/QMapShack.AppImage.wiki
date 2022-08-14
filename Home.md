@@ -9,6 +9,8 @@ Based on **QMapShack 1.16.1-development** commit: [da8c041](https://github.com/M
 |[Ubuntu-22.04](https://cloud.karl-karsten.de/s/C5xFS7eqrb5oDSF)|301 MB|4cedb5b6f8f3df91e317ed971247d1d0d5fcc778e0f2c2ea8959343c8a9131cd|
 |[Fedora-35](https://cloud.karl-karsten.de/s/6Q3AyLt4GGSD9xs)|810 MB|ccf0c996033994172ba70924d192c35d97b6b6288998b7574c5ecbd4e54a5e94|
 |[openSUSE-15.4](https://cloud.karl-karsten.de/s/PSS9RT3s6WbwHTX)|234 MB|b3211d238c768a2c5bcf74064baa709cb9dbf5f437ce707787f444f16600c0e0|
+|[Manjaro-20220814](https://cloud.karl-karsten.de/s/KKD5TjCCYEiKenr)|277 MB|d3eb3a08800dd9c754d9dceaf2c7486eb30bcbaa2aa46c6d74b7958c91532b84|
+
 
 ## Official latest version: QMapShack V_1.16.1
 Official latest QMapShack.AppImages can be downloaded from [here](https://github.com/Maproom/qmapshack/releases).
