@@ -9,7 +9,7 @@ Based on **QMapShack 1.17.0-development** commit: [6301026](https://github.com/M
 |[Ubuntu-22.04](https://cloud.karl-karsten.de/s/9BkncSSDbiT5WSL)|307 MB|3cd1207f57622f66bde6b69b72ea981103f4e6ca6eea56a1ae4754a083d63657|
 |[Fedora-37](https://cloud.karl-karsten.de/s/ZyPsSNzkf2HCze8)|830 MB|57c233edd39b4bfb6303767dc6c577262658bd28ff7c578786423d2ac17f07b4|
 |[openSUSE-15.4](https://cloud.karl-karsten.de/s/dojakFdcW8YFBgX)|239 MB|ab149f593ff6c93d555bce01b5db065f5ea2447c2a22bb5d9ec0b5165c5b5671|
-|[Manjaro-20220814](https://cloud.karl-karsten.de/s/aE45ogLGxgWFxBL)|288 MB|709a8c6723c416eb3ff418e4bfe78165ebf5b30e9fa16514469c79c746eb1752|
+|[Manjaro-20230912](https://cloud.karl-karsten.de/s/aE45ogLGxgWFxBL)|288 MB|709a8c6723c416eb3ff418e4bfe78165ebf5b30e9fa16514469c79c746eb1752|
 
 
 ## Official latest version: QMapShack V_1.17.0
